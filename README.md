@@ -1,5 +1,3 @@
-Absolutely! Here’s a concise and professional README.md tailored specifically for your project report, suitable for GitHub. This summary references your report, highlights your methodology, datasets, and how to run the code. You can further adjust sections as needed.
-
 # Evaluating the Performance of Machine Learning Techniques in Python
 
 ## Overview
